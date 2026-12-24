@@ -3,7 +3,7 @@
 
 package:
   name: r-bamlss
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8657c7598a5743ad5f8960f38f1a03a67f375268fd47a66b1d67371f5789ef5c
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
